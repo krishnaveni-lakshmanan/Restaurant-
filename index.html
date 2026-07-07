@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spice Haven Restaurant|Where Every Bite Tells a Story</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!--Floating Book Now Button-->
+    <a href="#reservation"
+   class="book-btn">Book Now</a> 
+
+    <header>
+        <h1>🍽️Spice Haven Restaurant</h1>
+        <p>Wher Every Bite Tells a Story| Delicious Food, Happy Moments</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#offers">Offers</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#reservation">Reservation</a>
+        <a href="#contact">Contact</a>        
+    </nav>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            Welcome to Spice Haven. We serve tasty and fresh food
+            with excellent customer service. Dishes made with love and Authentic Flavours.
+            Our Goal is to make evry meal a Memorable Exprience.
+        </p>
+    </section>
+    <section id="menu">
+        <h2>Our Menu</h2>
+     
+          <div class="item">
+            <h3>All kind of Pizzas</h3>
+            <p>Price: ₹299</p>
+        </div>
+
+        <div class="item">
+            <h3>Chicken Biryani</h3>
+            <p>Price: ₹249</p>
+        </div>
+
+        <div class="item">
+            <h3> chocolate Brownie</h3>
+            <p>Price: ₹149</p>
+        </div>
+    </section>
+
+    <section id="offers">
+            <h2>🎉Special offers</h2>
+
+            <div class="offer-box">
+                <h3>Weekend offer</h3>
+                <p>Get 20% OFF on all Family meals.</p>
+            </div>
+
+            <div class="offer-box">
+                <h3>Birthday Special</h3>
+                <p>Free dessert for birthday celebrations.</p>
+            </div>
+
+            <div class="offer-box">
+                <h3>Lunch Combo</h3>
+                <p>Buy 1 Combo and Get a Free Mocktail.</p>
+            </div>
+       </section>
+
+       <section id="reviews">
+            <h2>⭐ Customer Reviews</h2>
+            <div class="review">
+                <p>
+                    "Amazing food and Wonderful Service!"
+                </p>
+                <h4>-priya</h4>
+            </div>
+            <div class="review">
+                <p>"The biriyani was absolutely Delicious."
+                 </p>
+                <h4>-Arun</h4>
+            </div>
+            <div class="review">
+                <p>"Beautiful ambiance and friendly staff."
+                </p>
+                <h4>-Kavya</h4>
+            </div>
+        </section> 
+    
+
+    <section id="reservation">
+        <h2>📅Reserve a table</h2>
+
+        <form id="reservationForm" onsubmit="return bookTable(event)">
+
+        <input type="text"
+            placeholder="Your Name"
+            required>
+
+        <input type="email"
+            placeholder="Email Address"
+            required>
+
+        <input type="date"
+             required>
+
+        <input type="number"
+            placeholder="Number of Guests" min="1" max="10"
+            required>
+
+        <button type="submit">
+            Book Table
+        </button>
+
+        </form>
+        </section>
+
+        <section id="contact">
+        <h2>📞Contact Us</h2>
+        <p>📍Chennai,Tamil nadu</p>
+        <p>Phone: 📞+91 98765 43210</p>
+        <p>Email: ✉️spicehaven@gmail.com</p>
+    </section>
+        
+    <footer>
+        <p>© 2026 Spice Haven | Where Every Bite Tells a Story</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+.book-btn{
+    position:fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: orangered;
+    color:white;
+    padding: 12px 18px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+header {
+    background-color: orange;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: black;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+section {
+    padding: 20px;
+}
+
+.item {
+    border: 1px solid gray;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+@media (max-width: 600px){
+    header h1 {
+        font-size: 24px;
+    }
+    nav {
+        display: flex;
+        flex-direction: colum;
+        gap: 10px;
+        padding:15px
+    }
+    nav a{
+        margin: 5px 0;
+    }
+    .book-btn {
+        padding: 10px 14px;
+        font-size:14px;
+        bottom: 15px;
+        right: 15px;
+
+    }
+}
+}
